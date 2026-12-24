@@ -4,10 +4,10 @@
   "source": "ręcznie dodany plik icd-9_pl_cm_v_5.91.xlsx",
   "updatedAt": "2026-11-16T12:22:00Z",
   "latestSeen": "5.91",
-  "checkedAt": "2026-12-23T12:31:14Z",
+  "checkedAt": "2026-12-24T12:40:03Z",
   "latestFile": "icd-9_pl_cm_v_5.91.xlsx",
   "resort": {
-    "checkedAt": "2026-12-23T12:31:16Z",
+    "checkedAt": "2026-12-24T12:40:04Z",
     "amendments": [
       "DU/2017/999"
     ],
@@ -20,6 +20,7 @@
     "count": 12010,
     "fileDate": "2021-03-31",
     "checkedAt": "2026-12-23T12:31:17Z",
-    "portalNewest": "2021-03-31"
+    "portalNewest": "2021-03-31",
+    "failingSince": "2026-12-24T12:45:35Z"
   }
 }
